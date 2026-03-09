@@ -1,0 +1,77 @@
+# -------------------------------
+# Python artifacts
+# -------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+
+# -------------------------------
+# Virtual environments
+# -------------------------------
+venv/
+env/
+.venv/
+.env/
+
+# -------------------------------
+# Python distribution / packaging
+# -------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# -------------------------------
+# Windows specific
+# -------------------------------
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# -------------------------------
+# PyAutoGUI / automation temp files
+# -------------------------------
+*.png
+*.jpg
+*.bmp
+*.gif
+*.tiff
+*.ico
+
+# -------------------------------
+# Logs and runtime files
+# -------------------------------
+*.log
+*.pid
+*.sqlite3
+*.db
+*.bak
+*.swp
+
+# -------------------------------
+# YAML / config secrets
+# -------------------------------
+config.yaml
+*.env
+
+# -------------------------------
+# IDE / Editor
+# -------------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# -------------------------------
+# Misc / OS temp
+# -------------------------------
+.DS_Store
+*.tmp
+*.temp
+*.cache

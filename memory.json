@@ -1,0 +1,119 @@
+[
+  {
+    "user": "Open Notepad, type \"Hello World\", save as test.txt",
+    "plan": {
+      "goal": "unknown",
+      "actions": []
+    }
+  },
+  {
+    "user": "Open Notepad, type \"Hello World\", save as test.txt",
+    "plan": {
+      "goal": "unknown",
+      "actions": []
+    }
+  },
+  {
+    "user": "Instruction: Open Notepad, type \"Hello World\", save as test.txt",
+    "plan": {
+      "goal": "Write text in Notepad",
+      "actions": [
+        {
+          "tool": "open_notepad",
+          "args": {}
+        },
+        {
+          "tool": "type_text",
+          "args": {
+            "text": "hello world"
+          }
+        },
+        {
+          "tool": "save_as",
+          "args": {
+            "filename": "test.txt"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "user": "Open Notepad, type \"Hello World\", save as test.txt",
+    "plan": {
+      "goal": "Write text in Notepad",
+      "actions": [
+        {
+          "tool": "open_notepad",
+          "args": {}
+        },
+        {
+          "tool": "type_text",
+          "args": {
+            "text": "hello world"
+          }
+        },
+        {
+          "tool": "save_as",
+          "args": {
+            "filename": "test.txt"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "user": "Open Notepad, type \"Hello World\", save as C:\\Users\\YourName\\Desktop\\test.txt",
+    "plan": {
+      "goal": "Write text in Notepad",
+      "actions": [
+        {
+          "tool": "open_notepad",
+          "args": {}
+        },
+        {
+          "tool": "type_text",
+          "args": {
+            "text": "hello world"
+          }
+        },
+        {
+          "tool": "save_as",
+          "args": {
+            "filename": "c:\\users\\yourname\\desktop\\test.txt"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "user": "Open Notepad, type \"Hello World\", save as C:\\Users\\YourName\\Desktop\\test.txt",
+    "plan": {
+      "goal": "Write text in Notepad",
+      "actions": [
+        {
+          "tool": "open_notepad",
+          "args": {}
+        },
+        {
+          "tool": "type_text",
+          "args": {
+            "text": "hello world"
+          }
+        },
+        {
+          "tool": "save_as",
+          "args": {
+            "filename": "c:\\users\\yourname\\desktop\\test.txt"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "user": "Open WhatsApp and send \"Hello\" to Sigma pandit",
+    "plan": {
+      "goal": "unknown",
+      "actions": []
+    }
+  }
+]
